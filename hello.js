@@ -2,5 +2,3 @@
 console.log('Hello 10x!')
 console.log('My name is Dimitri')
 console.log('By the end of the academic year,I want to be able to carry out competitive projects')
-let cat=3
-for(cat){console.log(cat)}
